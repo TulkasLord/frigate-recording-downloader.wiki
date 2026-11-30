@@ -1,18 +1,28 @@
 
-* [Home](Home)
+# Documentation
 
-* **For users**
-  * [Installation](Installation)
-  * [Configuration and networking](Configuration)
-  * [User guide](User-Guide)
-  * [Troubleshooting](Troubleshooting)
-  * [Security and privacy](Security-and-Privacy)
+- [Home](Home)
 
-* **For maintainers**
-  * [Architecture](Architecture)
-  * [API reference](API-Reference)
-  * [Development](Development)
-  * [Testing and validation](Testing-and-Validation)
-  * [Translations](Translation-Guide)
-  * [Versioning](Versioning)
-  * [Contributing](Contributing)
+## User Guide
+
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [User Guide](User-Guide)
+- [Troubleshooting](Troubleshooting)
+- [Security](Security)
+
+## Technical Documentation
+
+- [Architecture](Architecture)
+- [API Reference](API-Reference)
+
+## Development
+
+- [Development](Development)
+- [Testing](Testing)
+- [Translation Guide](Translation-Guide)
+
+---
+
+[GitHub Repository](https://github.com/TulkasLord/frigate-recording-downloader)
+[Report an Issue](https://github.com/TulkasLord/frigate-recording-downloader/issues)
