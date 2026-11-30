@@ -6,7 +6,7 @@
 ## User Documentation
 
 - [Installation](01.-‐-Installation)
-- [Configuration](02.---Configuration-and-networking)
+- [Configuration](02.-‐-Configuration-and-networking)
 - [User Guide](03.---User-guide)
 - [Troubleshooting](04.---Troubleshooting)
 - [Security](05.---Security-and-privacy)
