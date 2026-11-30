@@ -1,7 +1,7 @@
 
 # Frigate Recording Downloader
 
-- [Home](../blob/main/docs/en/index.md)
+- [Home](Home)
 
 ## User Documentation
 
