@@ -6,18 +6,18 @@
 ## User Documentation
 
 - [Installation](01.-‐-Installation)
-- [Configuration](../blob/main/docs/en/configuration.md)
-- [User Guide](../blob/main/docs/en/user-guide.md)
-- [Troubleshooting](../blob/main/docs/en/troubleshooting.md)
-- [Security](../blob/main/docs/en/security.md)
+- [Configuration](02.---Configuration-and-networking)
+- [User Guide](03.---)
+- [Troubleshooting](04.---)
+- [Security](05.---)
 
 ## Technical Documentation
 
-- [Architecture](../blob/main/docs/en/architecture.md)
-- [API Reference](../blob/main/docs/en/api-reference.md)
+- [Architecture](06.---)
+- [API Reference](07.---)
 
 ## Development
 
-- [Development Guide](../blob/main/docs/en/development.md)
-- [Testing](../blob/main/docs/en/testing.md)
-- [Translation Guide](../blob/main/docs/en/translation-guide.md)
+- [Development Guide](08.---)
+- [Testing](09.---)
+- [Translation Guide](10.---)
