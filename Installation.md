@@ -1,5 +1,3 @@
-# Installation
-
 > **Development-stage software:** Frigate Recording Downloader is in the 0.x early-development series and is not yet recommended for production use. Review the [project status](Home#project-status) before installing it.
 
 ## Requirements
