@@ -5,7 +5,7 @@
 
 ## User Documentation
 
-- [Installation](../blob/main/docs/en/installation.md)
+- [Installation](01.-‐-Installation)
 - [Configuration](../blob/main/docs/en/configuration.md)
 - [User Guide](../blob/main/docs/en/user-guide.md)
 - [Troubleshooting](../blob/main/docs/en/troubleshooting.md)
